@@ -1,0 +1,191 @@
+                        <tr>
+
+                            <td>Red Cross Blood Bank</td>
+                            <td>Hyderabad</td>
+                            <td>A+, B+, O+, O-</td>
+                            <td>+91 9876543210</td>
+
+                            <td>
+
+                                <button class="btn btn-danger btn-sm details-btn">
+
+                                    <i class="bi bi-info-circle-fill"></i>
+
+                                    Details
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Apollo Blood Center</td>
+                            <td>Hyderabad</td>
+                            <td>All Blood Groups</td>
+                            <td>+91 9123456780</td>
+
+                            <td>
+
+                                <button class="btn btn-danger btn-sm details-btn">
+
+                                    <i class="bi bi-info-circle-fill"></i>
+
+                                    Details
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Care Blood Bank</td>
+                            <td>Secunderabad</td>
+                            <td>A+, AB+, B-, O+</td>
+                            <td>+91 9988776655</td>
+
+                            <td>
+
+                                <button class="btn btn-danger btn-sm details-btn">
+
+                                    <i class="bi bi-info-circle-fill"></i>
+
+                                    Details
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Yashoda Blood Bank</td>
+                            <td>Hyderabad</td>
+                            <td>All Blood Groups</td>
+                            <td>+91 9012345678</td>
+
+                            <td>
+
+                                <button class="btn btn-danger btn-sm details-btn">
+
+                                    <i class="bi bi-info-circle-fill"></i>
+
+                                    Details
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Government Blood Bank</td>
+                            <td>Vijayawada</td>
+                            <td>B+, O+, AB-, O-</td>
+                            <td>+91 9876501234</td>
+
+                            <td>
+
+                                <button class="btn btn-danger btn-sm details-btn">
+
+                                    <i class="bi bi-info-circle-fill"></i>
+
+                                    Details
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- No Results -->
+
+            <div id="noBankResults"
+                 class="alert alert-warning mt-3 d-none">
+
+                <i class="bi bi-exclamation-circle-fill"></i>
+
+                No blood banks found for the selected filters.
+
+            </div>
+
+        </div>
+
+        <!-- Information Card -->
+
+        <div class="blood-bank-card mt-4">
+
+            <h4 class="mb-3">
+
+                Important Information
+
+            </h4>
+
+            <ul class="mb-0">
+
+                <li>Always call the blood bank before visiting.</li>
+
+                <li>Carry a valid government-issued ID.</li>
+
+                <li>Blood availability changes throughout the day.</li>
+
+                <li>Emergency requests are handled on priority.</li>
+
+                <li>Hospital referrals may be required in some cases.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white text-center py-4 mt-5">
+
+    <div class="container">
+
+        <p class="mb-1">
+
+            &copy; 2026 BloodConnect. All Rights Reserved.
+
+        </p>
+
+        <small>
+
+            Together We Save Lives.
+
+        </small>
+
+    </div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Main JS -->
+
+<script src="js/main.js"></script>
+
+<!-- Blood Bank JS -->
+
+<script src="js/blood-bank.js"></script>
+
+</body>
+
+</html>

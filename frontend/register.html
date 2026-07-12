@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | Blood Donation Management System</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+
+                <i class="bi bi-heart-pulse-fill"></i>
+
+                BloodConnect
+
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="register.html">Register</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= REGISTER SECTION ================= -->
+
+    <section class="register-section">
+
+        <div class="container">
+
+            <div class="row justify-content-center align-items-center">
+
+                <!-- Left Image -->
+
+                <div class="col-lg-5 d-none d-lg-block">
+
+                    <img src="images/register.png"
+                        class="img-fluid"
+                        alt="Register">
+
+                </div>
+
+                <!-- Registration Form -->
+
+                <div class="col-lg-7">
+
+                    <div class="register-card shadow-lg">
+
+                        <div class="text-center mb-4">
+
+                            <i class="bi bi-person-plus-fill register-icon"></i>
+
+                            <h2>Create Your Account</h2>
+
+                            <p>
+                                Register as a blood donor or recipient
+                            </p>
+
+                        </div>
+
+                        <form id="registerForm">
+
+                            <!-- Full Name -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Full Name
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+
+                                        <i class="bi bi-person-fill"></i>
+
+                                    </span>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="fullname"
+                                        placeholder="Enter your full name"
+                                        required>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Email -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Email Address
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+
+                                        <i class="bi bi-envelope-fill"></i>
+
+                                    </span>
+
+                                    <input
+                                        type="email"
+                                        class="form-control"
+                                        id="email"
+                                        placeholder="Enter your email"
+                                        required>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Phone -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Mobile Number
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+
+                                        <i class="bi bi-telephone-fill"></i>
+
+                                    </span>
+
+                                    <input
+                                        type="tel"
+                                        class="form-control"
+                                        id="phone"
+                                        placeholder="Enter mobile number"
+                                        required>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Blood Group -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Blood Group
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="bloodGroup"
+                                    required>
+
+                                    <option value="">
+                                        Select Blood Group
+                                    </option>
+
+                                    <option>A+</option>
+                                    <option>A-</option>
+                                    <option>B+</option>
+                                    <option>B-</option>
+                                    <option>AB+</option>
+                                    <option>AB-</option>
+                                    <option>O+</option>
+                                    <option>O-</option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- User Role -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+
+                                    Register As
+
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="role"
+                                    required>
+
+                                    <option value="">
+                                        Select Role
+                                    </option>
+
+                                    <option value="donor">
+                                        Donor
+                                    </option>
+
+                                    <option value="recipient">
+                                        Recipient
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- Password -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Password
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+
+                                        <i class="bi bi-lock-fill"></i>
+
+                                    </span>
+
+                                    <input
+                                        type="password"
+                                        class="form-control"
+                                        id="password"
+                                        placeholder="Create password"
+                                        required>
+
+                                </div>
+
+                                <div class="password-strength">
+
+                                    <span id="strengthBar"></span>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Confirm Password -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Confirm Password
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+
+                                        <i class="bi bi-shield-lock-fill"></i>
+
+                                    </span>
+
+                                    <input
+                                        type="password"
+                                        class="form-control"
+                                        id="confirmPassword"
+                                        placeholder="Confirm password"
+                                        required>
+
+                                </div>
+
+                            </div>
+                                                        <!-- Address -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Address
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="address"
+                                    rows="3"
+                                    placeholder="Enter your address"
+                                    required></textarea>
+
+                            </div>
+
+                            <!-- Date of Birth & Gender -->
+
+                            <div class="row">
+
+                                <div class="col-md-6 mb-3">
+
+                                    <label class="form-label">
+                                        Date of Birth
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        class="form-control"
+                                        id="dob"
+                                        required>
+
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+
+                                    <label class="form-label">
+                                        Gender
+                                    </label>
+
+                                    <select
+                                        class="form-select"
+                                        id="gender"
+                                        required>
+
+                                        <option value="">
+                                            Select Gender
+                                        </option>
+
+                                        <option>Male</option>
+                                        <option>Female</option>
+                                        <option>Other</option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Terms -->
+
+                            <div class="form-check mb-4">
+
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="terms"
+                                    required>
+
+                                <label
+                                    class="form-check-label"
+                                    for="terms">
+
+                                    I agree to the Terms &
+                                    Conditions and Privacy Policy.
+
+                                </label>
+
+                            </div>
+
+                            <!-- Register Button -->
+
+                            <div class="d-grid">
+
+                                <button
+                                    type="submit"
+                                    class="btn btn-danger btn-lg">
+
+                                    <i class="bi bi-person-plus-fill"></i>
+
+                                    Register
+
+                                </button>
+
+                            </div>
+
+                            <!-- Login Link -->
+
+                            <div class="text-center mt-4">
+
+                                <p>
+
+                                    Already have an account?
+
+                                    <a href="login.html"
+                                        class="text-danger fw-bold">
+
+                                        Login Here
+
+                                    </a>
+
+                                </p>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-4">
+
+                    <h4>BloodConnect</h4>
+
+                    <p>
+
+                        Connecting blood donors with people in need,
+                        one donation at a time.
+
+                    </p>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="about.html">About</a>
+                        </li>
+
+                        <li>
+                            <a href="search.html">Search Donor</a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h5>Follow Us</h5>
+
+                    <i class="bi bi-facebook fs-3 me-3"></i>
+                    <i class="bi bi-instagram fs-3 me-3"></i>
+                    <i class="bi bi-twitter-x fs-3"></i>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="text-center mb-0">
+
+                © 2026 Blood Donation Management System.
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Main JS -->
+
+    <script src="js/main.js"></script>
+
+    <!-- Register JS -->
+
+    <script src="js/register.js"></script>
+
+</body>
+
+</html>
