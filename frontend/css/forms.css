@@ -1,0 +1,550 @@
+/* ==========================================
+   FORMS.CSS (PART 1)
+   Blood Donation Management System
+==========================================*/
+
+/* Login Section */
+
+.login-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#fff5f5,#ffeaea);
+    padding:80px 0;
+}
+
+/* Login Card */
+
+.login-card{
+    background:#ffffff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.login-card:hover{
+    transform:translateY(-5px);
+}
+
+/* Login Icon */
+
+.login-icon{
+    font-size:70px;
+    color:#d90429;
+}
+
+/* Heading */
+
+.login-card h2{
+    color:#d90429;
+    font-weight:700;
+}
+
+.login-card p{
+    color:#666;
+}
+
+/* Labels */
+
+.form-label{
+    font-weight:600;
+    color:#444;
+}
+
+/* Inputs */
+
+.form-control{
+    height:50px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    transition:.3s;
+}
+
+.form-control:focus{
+    border-color:#d90429;
+    box-shadow:0 0 0 .2rem rgba(217,4,41,.2);
+}
+
+/* Input Group */
+
+.input-group-text{
+    background:#d90429;
+    color:#fff;
+    border:none;
+}
+
+.input-group .btn{
+    border-color:#ddd;
+}
+
+/* Remember Me */
+
+.form-check-label{
+    color:#555;
+}
+
+.form-check-input:checked{
+    background:#d90429;
+    border-color:#d90429;
+}
+
+/* Forgot Password */
+
+.login-card a{
+    text-decoration:none;
+}
+
+.login-card a:hover{
+    text-decoration:underline;
+}
+
+/* Login Button */
+
+.login-card .btn-danger{
+    background:#d90429;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.login-card .btn-danger:hover{
+    background:#b00020;
+    transform:translateY(-2px);
+}
+
+/* Outline Buttons */
+
+.btn-outline-danger{
+    border:2px solid #d90429;
+    color:#d90429;
+    transition:.3s;
+}
+
+.btn-outline-danger:hover{
+    background:#d90429;
+    color:#fff;
+}
+
+.btn-outline-dark{
+    transition:.3s;
+}
+
+.btn-outline-dark:hover{
+    transform:translateY(-2px);
+}
+
+/* Divider */
+
+.text-muted{
+    font-size:14px;
+    font-weight:500;
+}
+
+/* Login Image */
+
+.login-section img{
+    max-width:90%;
+    animation:floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* Input Hover */
+
+.form-control:hover{
+    border-color:#d90429;
+}
+
+/* Placeholder */
+
+.form-control::placeholder{
+    color:#999;
+}
+
+/* Login Card Animation */
+
+.login-card{
+    animation:slideUp .8s ease;
+}
+
+@keyframes slideUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Button Icons */
+
+.btn i{
+    margin-right:6px;
+}
+
+/* Error Text */
+
+.error{
+    color:red;
+    font-size:13px;
+    margin-top:5px;
+}
+
+/* Success Message */
+
+.success{
+    color:green;
+    font-size:14px;
+    margin-top:8px;
+}
+
+/* Form Spacing */
+
+.mb-3{
+    margin-bottom:20px !important;
+}
+
+.d-grid .btn{
+    padding:12px;
+    font-weight:600;
+}
+/* ==========================================
+   FORMS.CSS (PART 2)
+==========================================*/
+
+/* ===========================
+   Register Section
+=========================== */
+
+.register-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#fff,#ffeaea);
+    padding:80px 0;
+}
+
+.register-card{
+    background:#fff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+    animation:slideUp .8s ease;
+}
+
+.register-card h2{
+    color:#d90429;
+    font-weight:700;
+}
+
+.register-card p{
+    color:#666;
+}
+
+/* ===========================
+   Register Icon
+=========================== */
+
+.register-icon{
+    font-size:70px;
+    color:#d90429;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   Select Box
+=========================== */
+
+select.form-control,
+select.form-select{
+
+    height:50px;
+    border-radius:10px;
+
+}
+
+.form-select:focus{
+
+    border-color:#d90429;
+    box-shadow:0 0 0 .2rem rgba(217,4,41,.2);
+
+}
+
+/* ===========================
+   Textarea
+=========================== */
+
+textarea.form-control{
+
+    resize:none;
+    border-radius:10px;
+
+}
+
+/* ===========================
+   Password Strength
+=========================== */
+
+.password-strength{
+
+    width:100%;
+    height:8px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:10px;
+
+}
+
+.password-strength span{
+
+    display:block;
+    height:100%;
+    width:0;
+    background:#d90429;
+    transition:.4s;
+
+}
+
+/* ===========================
+   Validation
+=========================== */
+
+input:valid{
+
+    border-color:#28a745;
+
+}
+
+input:invalid:focus{
+
+    border-color:#dc3545;
+
+}
+
+/* ===========================
+   Checkbox
+=========================== */
+
+.form-check{
+
+    margin-top:10px;
+
+}
+
+.form-check-input{
+
+    cursor:pointer;
+
+}
+
+.form-check-label{
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+   Form Links
+=========================== */
+
+.register-card a{
+
+    color:#d90429;
+    text-decoration:none;
+    font-weight:600;
+
+}
+
+.register-card a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.register-card .btn-danger{
+
+    background:#d90429;
+    color:#ffffff;
+    border:none;
+    border-radius:10px;
+    transition:.3s;
+
+}
+
+.register-card .btn-danger:hover{
+
+    background:#b00020;
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   Form Animation
+=========================== */
+
+.register-card:hover{
+
+    transform:translateY(-5px);
+    transition:.3s;
+
+}
+
+/* ===========================
+   Input Icons
+=========================== */
+
+.input-group-text{
+
+    min-width:50px;
+    justify-content:center;
+
+}
+
+/* ===========================
+   Utility Classes
+=========================== */
+
+.rounded-15{
+
+    border-radius:15px;
+
+}
+
+.shadow-form{
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.bg-light-red{
+
+    background:#fff5f5;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+    .login-section,
+    .register-section{
+
+        padding:60px 20px;
+
+    }
+
+    .login-card,
+    .register-card{
+
+        margin-top:30px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .login-card,
+    .register-card{
+
+        padding:30px 25px;
+
+    }
+
+    .login-icon,
+    .register-icon{
+
+        font-size:60px;
+
+    }
+
+    .login-card h2,
+    .register-card h2{
+
+        font-size:28px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .login-card,
+    .register-card{
+
+        padding:25px 20px;
+
+    }
+
+    .login-section,
+    .register-section{
+
+        padding:40px 15px;
+
+    }
+
+    .login-icon,
+    .register-icon{
+
+        font-size:50px;
+
+    }
+
+    .form-control,
+    .form-select{
+
+        height:45px;
+
+    }
+
+}
+
+/* ===========================
+   Focus Animation
+=========================== */
+
+.form-control,
+.form-select{
+
+    transition:.3s ease;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    transform:scale(1.01);
+
+}
+
+/* ===========================
+   End of forms.css
+=========================== */

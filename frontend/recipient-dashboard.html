@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recipient Dashboard | BloodConnect</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-wrapper">
+
+    <!-- =========================
+            SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+
+            <h3>
+
+                <i class="bi bi-heart-pulse-fill"></i>
+
+                BloodConnect
+
+            </h3>
+
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li class="active">
+
+                <a href="recipient-dashboard.html">
+
+                    <i class="bi bi-speedometer2"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#">
+
+                    <i class="bi bi-droplet-fill"></i>
+
+                    Request Blood
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#">
+
+                    <i class="bi bi-search-heart-fill"></i>
+
+                    Find Donors
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#">
+
+                    <i class="bi bi-clock-history"></i>
+
+                    Request History
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#">
+
+                    <i class="bi bi-bell-fill"></i>
+
+                    Notifications
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#">
+
+                    <i class="bi bi-person-fill"></i>
+
+                    My Profile
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="index.html">
+
+                    <i class="bi bi-house-fill"></i>
+
+                    Home
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="login.html">
+
+                    <i class="bi bi-box-arrow-right"></i>
+
+                    Logout
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- =========================
+            MAIN CONTENT
+    ========================== -->
+
+    <main class="main-content">
+
+        <!-- Top Navbar -->
+
+        <nav class="top-navbar">
+
+            <h2>
+
+                Welcome,
+
+                <span class="text-danger">
+
+                    Mezan
+
+                </span>
+
+            </h2>
+
+            <div class="profile-area">
+
+                <i class="bi bi-person-circle"></i>
+
+            </div>
+
+        </nav>
+
+        <!-- Page Content -->
+
+        <div class="container-fluid mt-4">
+
+            <h3 class="mb-4">
+
+                Recipient Dashboard
+
+            </h3>
+
+            <!-- =========================
+                    Statistics Cards
+            ========================== -->
+
+            <div class="row">
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <div class="dashboard-card">
+
+                        <i class="bi bi-droplet-half card-icon"></i>
+
+                        <h4>
+
+                            O+
+
+                        </h4>
+
+                        <p>
+
+                            Required Blood Group
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <div class="dashboard-card">
+
+                        <i class="bi bi-search-heart card-icon"></i>
+
+                        <h4>
+
+                            18
+
+                        </h4>
+
+                        <p>
+
+                            Matching Donors
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <div class="dashboard-card">
+
+                        <i class="bi bi-clock-history card-icon"></i>
+
+                        <h4>
+
+                            3
+
+                        </h4>
+
+                        <p>
+
+                            Active Requests
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <div class="dashboard-card">
+
+                        <i class="bi bi-check-circle-fill card-icon"></i>
+
+                        <h4 class="text-success">
+
+                            Approved
+
+                        </h4>
+
+                        <p>
+
+                            Latest Request Status
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- =========================
+                    Blood Request Status
+            ========================== -->
+
+            <div class="alert alert-danger">
+
+                <i class="bi bi-exclamation-triangle-fill"></i>
+
+                Your blood request has been approved.
+                Please visit <strong>Apollo Hospital</strong> before
+                <strong>12 July 2026</strong>.
+
+            </div>
+
+            <!-- =========================
+                    Notifications
+            ========================== -->
+
+            <div class="row">
+
+                <div class="col-lg-8">
+
+                    <div class="dashboard-box">
+
+                        <h4 class="mb-3">
+
+                            Recent Notifications
+
+                        </h4>
+
+                        <table class="table table-hover">
+
+                            <thead class="table-danger">
+
+                                <tr>
+
+                                    <th>Date</th>
+                                    <th>Notification</th>
+                                    <th>Status</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+
+                                    <td>09 Jul 2026</td>
+
+                                    <td>
+
+                                        Blood request approved.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="badge bg-success">
+
+                                            Approved
+
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <td>08 Jul 2026</td>
+
+                                    <td>
+
+                                        Two new donors matched your request.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="badge bg-primary">
+
+                                            New
+
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <td>07 Jul 2026</td>
+
+                                    <td>
+
+                                        Medical documents verified.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="badge bg-success">
+
+                                            Verified
+
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+                                <!-- Recipient Profile -->
+
+                <div class="col-lg-4">
+
+                    <div class="dashboard-box text-center">
+
+                        <img src="images/profile.png"
+                             class="profile-img mb-3"
+                             alt="Recipient Profile">
+
+                        <h4>
+
+                            Mezan Khan
+
+                        </h4>
+
+                        <p class="text-muted">
+
+                            Blood Recipient
+
+                        </p>
+
+                        <hr>
+
+                        <p>
+
+                            <strong>Blood Group:</strong> O+
+
+                        </p>
+
+                        <p>
+
+                            <strong>Email:</strong> mezan@gmail.com
+
+                        </p>
+
+                        <p>
+
+                            <strong>Phone:</strong> +91 9876543210
+
+                        </p>
+
+                        <button id="editRecipientProfileBtn"
+                                class="btn btn-danger w-100">
+
+                            <i class="bi bi-pencil-square"></i>
+
+                            Edit Profile
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Compatible Donors -->
+
+            <div class="dashboard-box mt-4">
+
+                <h4 class="mb-3">
+
+                    Compatible Donors
+
+                </h4>
+
+                <table class="table table-striped table-hover">
+
+                    <thead class="table-danger">
+
+                        <tr>
+
+                            <th>Name</th>
+                            <th>Blood Group</th>
+                            <th>City</th>
+                            <th>Availability</th>
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>Rahul Sharma</td>
+                            <td>O+</td>
+                            <td>Hyderabad</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Available
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <button class="btn btn-success btn-sm">
+
+                                    Contact
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Priya Singh</td>
+                            <td>O+</td>
+                            <td>Secunderabad</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Available
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <button class="btn btn-success btn-sm">
+
+                                    Contact
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Arjun Kumar</td>
+                            <td>O+</td>
+                            <td>Hyderabad</td>
+
+                            <td>
+
+                                <span class="badge bg-warning text-dark">
+
+                                    Busy
+
+                                </span>
+
+                            </td>
+
+                            <td>
+
+                                <button class="btn btn-secondary btn-sm"
+                                        disabled>
+
+                                    Unavailable
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Request History -->
+
+            <div class="dashboard-box mt-4">
+
+                <h4 class="mb-3">
+
+                    Blood Request History
+
+                </h4>
+
+                <table class="table table-striped table-hover">
+
+                    <thead class="table-danger">
+
+                        <tr>
+
+                            <th>Date</th>
+                            <th>Hospital</th>
+                            <th>Blood Group</th>
+                            <th>Status</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>02 Jul 2026</td>
+                            <td>Apollo Hospital</td>
+                            <td>O+</td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Completed
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>08 Jul 2026</td>
+                            <td>Care Hospital</td>
+                            <td>O+</td>
+
+                            <td>
+
+                                <span class="badge bg-warning text-dark">
+
+                                    Processing
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Quick Actions -->
+
+            <div class="row mt-4">
+
+                <div class="col-md-4 mb-3">
+
+                    <button id="requestBloodBtn"
+                            class="btn btn-danger w-100 py-3">
+
+                        <i class="bi bi-droplet-fill"></i>
+
+                        Request Blood
+
+                    </button>
+
+                </div>
+
+                <div class="col-md-4 mb-3">
+
+                    <button id="findDonorBtn"
+                            class="btn btn-outline-danger w-100 py-3">
+
+                        <i class="bi bi-search-heart"></i>
+
+                        Find Donors
+
+                    </button>
+
+                </div>
+
+                <div class="col-md-4 mb-3">
+
+                    <button id="downloadReceiptBtn"
+                            class="btn btn-outline-dark w-100 py-3">
+
+                        <i class="bi bi-download"></i>
+
+                        Download Receipt
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Footer -->
+
+<footer class="text-center py-3 mt-4 bg-light">
+
+    <p class="mb-0">
+
+        © 2026 BloodConnect | Recipient Dashboard
+
+    </p>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Main JS -->
+
+<script src="js/main.js"></script>
+
+<!-- Recipient JS -->
+
+<script src="js/recipient.js"></script>
+
+</body>
+
+</html>

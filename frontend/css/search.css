@@ -1,0 +1,531 @@
+/* ==========================================
+   search.css - Part 1
+   BloodConnect
+========================================== */
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f9fa;
+    color:#333;
+
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+
+    box-shadow:0 2px 12px rgba(0,0,0,.08);
+
+}
+
+.navbar-brand{
+
+    font-size:1.5rem;
+    font-weight:700;
+
+}
+
+.navbar-brand i{
+
+    margin-right:8px;
+
+}
+
+.nav-link{
+
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#ffe5e5 !important;
+
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.search-header{
+
+    background:linear-gradient(rgba(220,53,69,.90),
+               rgba(220,53,69,.90)),
+               url("../images/blood-banner.jpg") center/cover;
+
+    color:#fff;
+
+    padding:80px 0;
+
+    text-align:center;
+
+}
+
+.search-header h1{
+
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:15px;
+
+}
+
+.search-header p{
+
+    font-size:18px;
+    max-width:700px;
+    margin:auto;
+    opacity:.95;
+
+}
+
+/* ===========================
+   Search Section
+=========================== */
+
+.search-section{
+
+    padding:60px 0;
+
+}
+
+/* Search Card */
+
+.search-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    animation:fadeUp .6s ease;
+
+}
+
+.search-card h3{
+
+    color:#dc3545;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   Form Elements
+=========================== */
+
+.form-label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+}
+
+.form-control,
+.form-select{
+
+    height:48px;
+
+    border-radius:10px;
+
+    border:1px solid #ced4da;
+
+    transition:.3s;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#dc3545;
+
+    box-shadow:0 0 0 .2rem rgba(220,53,69,.15);
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn{
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-danger{
+
+    background:#dc3545;
+
+    border-color:#dc3545;
+
+}
+
+.btn-danger:hover{
+
+    background:#bb2d3b;
+
+    border-color:#bb2d3b;
+
+}
+
+.btn-outline-danger:hover{
+
+    color:#fff;
+
+}
+/* ==========================================
+   search.css - Part 2
+========================================== */
+
+/* ===========================
+   Donor Results Table
+=========================== */
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table thead{
+
+    vertical-align:middle;
+
+}
+
+.table th{
+
+    font-weight:600;
+    border-bottom:2px solid #dee2e6;
+    color:#333;
+
+}
+
+.table td{
+
+    vertical-align:middle;
+
+}
+
+.table tbody tr{
+
+    transition:.3s;
+
+}
+
+.table tbody tr:hover{
+
+    background:#fff5f5;
+
+}
+
+/* ===========================
+   Badges
+=========================== */
+
+.badge{
+
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+
+}
+
+/* ===========================
+   Contact Button
+=========================== */
+
+.contact-btn{
+
+    min-width:100px;
+
+}
+
+.contact-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   No Results
+=========================== */
+
+#noResults{
+
+    border-radius:10px;
+
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+
+    margin-top:60px;
+
+}
+
+footer p{
+
+    margin-bottom:5px;
+
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   Responsive - Tablet
+=========================== */
+
+@media (max-width:992px){
+
+    .search-header{
+
+        padding:60px 0;
+
+    }
+
+    .search-header h1{
+
+        font-size:34px;
+
+    }
+
+    .search-card{
+
+        padding:25px;
+
+    }
+
+}
+
+/* ===========================
+   Responsive - Mobile
+=========================== */
+
+@media (max-width:768px){
+
+    .search-header{
+
+        padding:50px 20px;
+
+    }
+
+    .search-header h1{
+
+        font-size:28px;
+
+    }
+
+    .search-header p{
+
+        font-size:16px;
+
+    }
+
+    .search-section{
+
+        padding:40px 0;
+
+    }
+
+    .search-card{
+
+        padding:20px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    .table{
+
+        font-size:14px;
+
+    }
+
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width:576px){
+
+    .search-header h1{
+
+        font-size:24px;
+
+    }
+
+    .search-header p{
+
+        font-size:15px;
+
+    }
+
+    .search-card{
+
+        padding:18px;
+
+    }
+
+    .form-control,
+    .form-select{
+
+        height:45px;
+
+    }
+
+}
+
+/* ===========================
+   Utility Classes
+=========================== */
+
+.shadow-card{
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.rounded-15{
+
+    border-radius:15px;
+
+}
+
+.text-red{
+
+    color:#dc3545;
+
+}
+
+.bg-light-red{
+
+    background:#fff5f5;
+
+}
+
+/* ==========================================
+   Text Color Fixes
+========================================== */
+
+/* Red buttons */
+
+.btn-danger,
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-danger:active{
+
+    color:#fff !important;
+
+}
+
+/* Navbar */
+
+.navbar-dark .navbar-brand,
+.navbar-dark .nav-link,
+.navbar-dark .navbar-toggler{
+
+    color:#fff !important;
+
+}
+
+.navbar-dark .nav-link.active{
+
+    color:#fff !important;
+    font-weight:600;
+
+}
+
+/* Table header */
+
+.table-danger th{
+
+    color:#fff !important;
+
+}
+
+/* Hero Section */
+
+.search-header h1,
+.search-header p{
+
+    color:#fff;
+
+}
+
+/* Icons inside red buttons */
+
+.btn-danger i{
+
+    color:#fff;
+
+}
+
+/* Contact buttons */
+
+.contact-btn{
+
+    color:#fff !important;
+
+}
+
+.contact-btn i{
+
+    color:#fff !important;
+
+}
+
+/* ==========================================
+   End of search.css
+========================================== */
